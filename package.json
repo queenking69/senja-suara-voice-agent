@@ -1,0 +1,1 @@
+{"description":"Voice-first flood hotline for Indonesia, powered by Twilio ConversationRelay. No app, no internet, no literacy barrier: just call.","engines":{"node":">=20"},"license":"MIT","name":"senja-suara","scripts":{"simulate":"node src/simulate.mjs","start":"node src/server.mjs","test":"node --test"},"type":"module","version":"1.0.0"}
